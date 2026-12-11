@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 3</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Горячая вода еле тёплая. С чего начать, чтобы получить перерасчёт?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Порядок: заявка в диспетчерскую → проверка → акт → требование перерасчёта.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Сообщить в аварийно-диспетчерскую службу и добиться акта замера (раздел X ПП № 354)</text><feedback format="html"><text>Верно: акт фиксирует нарушение качества, подписывают потребитель и исполнитель.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу перестать платить за квартиру полностью</text><feedback format="html"><text>Отказ платить ведёт к долгу и пеням, а не к перерасчёту.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Купить свой водонагреватель и молчать</text><feedback format="html"><text>Покупка не решает вопрос с УК и может нарушать правила.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Просто подождать месяц без заявки</text><feedback format="html"><text>Без обращения и акта фиксировать период нарушения сложнее.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Каковы допустимые отклонения температуры горячей воды по ПП № 354 (норма 60–75 °C)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Норма 60–75 °C; допуски: ночью ≤5 °C, днём ≤3 °C.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Ночью (0:00–5:00) — до 5 °C, днём (5:00–0:00) — до 3 °C</text><feedback format="html"><text>Верно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Всегда ровно 10 °C в любое время суток</text><feedback format="html"><text>Допуски различаются: ночью 5 °C, днём 3 °C.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Днём 5 °C, ночью 3 °C</text><feedback format="html"><text>Перепутаны: ночью допуск больше.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ноль: любое отклонение на 1 °C запрещено</text><feedback format="html"><text>Норматив допускает небольшие отклонения.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Вода ниже допустимого уровня. Как считается снижение платы?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>За каждый час и каждые 3 °C сверх допуска плата снижается на 0,1 %.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>0,1 % от размера платы за каждый час и за каждые 3 °C сверх допустимого отклонения</text><feedback format="html"><text>Верно: снижение зависит от часов нарушения и величины превышения.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1 % за весь месяц, независимо от длительности</text><feedback format="html"><text>Учитываются часы и градусы сверх допуска.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Фиксированно 50 % за месяц</text><feedback format="html"><text>Такой фиксированной скидки нет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Плату не снижают, только извинения</text><feedback format="html"><text>Перерасчёт — обязанность исполнителя при подтверждённом нарушении.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>УК не реагирует на заявки и акт. Куда жаловаться и какой срок ответа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Жалоба на УК — в ГЖИ, ответ до 30 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В государственную жилищную инспекцию (ГЖИ), срок рассмотрения — 30 дней</text><feedback format="html"><text>Верно: 30 дней по 59-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Роспотребнадзор по любому вопросу ЖКХ</text><feedback format="html"><text>По качеству коммунальных услуг и УК ведёт контроль ГЖИ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В трудовую инспекцию</text><feedback format="html"><text>Трудовая инспекция к ЖКХ отношения не имеет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никуда: УК подчиняется только собственникам</text><feedback format="html"><text>Деятельность УК контролирует ГЖИ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>На чём основаны обязанности УК по содержанию дома?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 161–162 ЖК РФ + минимальный перечень ПП № 290.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>На договоре управления и минимальном перечне работ по ПП № 290</text><feedback format="html"><text>Верно: ЖК РФ ст. 161–162 и ПП № 290 от 03.04.2013.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только на устных обещаниях на собрании</text><feedback format="html"><text>Нужен договор управления.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>На рекламе УК в подъезде</text><feedback format="html"><text>Обязанности определяются договором и нормативами.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>УК ничего не обязана делать по общему имуществу</text><feedback format="html"><text>Содержание общего имущества — базовая обязанность УК.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Собственники недовольны УК. Можно ли её сменить?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Смена УК возможна в любое время решением ОСС.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Да, в любое время решением общего собрания собственников (ст. 161 ЖК РФ)</text><feedback format="html"><text>Верно: собственники выбирают способ управления и УК.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только раз в десять лет</text><feedback format="html"><text>Ограничения по частоте в законе нет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только с разрешения самой УК</text><feedback format="html"><text>УК не решает за собственников.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет, дом закреплён за первой УК без права смены</text><feedback format="html"><text>Смена УК — право собственников.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Приёмка квартиры от застройщика: нашли трещину и перекос двери. Что сделать до подписания акта?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>До подписания акта недостатки вносим в ведомость; права по ст. 7 214-ФЗ.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Зафиксировать недостатки в акте/дефектной ведомости (ст. 8 214-ФЗ) и потребовать устранения</text><feedback format="html"><text>Верно: недостатки нужно отразить до подписания акта.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Подписать акт «без замечаний», а потом устно жаловаться</text><feedback format="html"><text>Подписание без замечаний затруднит доказательство.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отказаться от квартиры без каких-либо вариантов</text><feedback format="html"><text>Ст. 7 даёт выбор: устранить, уменьшить цену или возместить расходы.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего, застройщик сам всё увидит</text><feedback format="html"><text>Фиксация дефектов — забота участника при приёмке.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Как считается неустойка за просрочку передачи квартиры для гражданина по ст. 6 214-ФЗ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Формула: цена договора × ключевая ставка ÷ 150 × дни просрочки.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>1/150 ключевой ставки ЦБ от цены договора за каждый день просрочки</text><feedback format="html"><text>Верно: база — цена договора, ставка 1/150.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1/300 от арендной платы за месяц</text><feedback format="html"><text>Для граждан 1/150, а база — цена договора.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Фиксированные 100 ₽ за весь срок</text><feedback format="html"><text>Неустойка зависит от цены договора и дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Неустойка не положена при долевом строительстве</text><feedback format="html"><text>Ст. 6 214-ФЗ прямо её предусматривает.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Прокуратура в споре с УК — это:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Прокуратура осуществляет надзор за исполнением законов.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Надзорная инстанция: может проверить законность действий УК и органов власти</text><feedback format="html"><text>Верно: обращение в прокуратуру — эскалация при бездействии.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Суд первой инстанции по любым спорам</text><feedback format="html"><text>Прокуратура — надзорный орган, не суд.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Коммерческая компания по ремонту подъездов</text><feedback format="html"><text>Прокуратура не ремонтирует дома.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Орган, который сам выбирает УК для дома</text><feedback format="html"><text>УК выбирают собственники.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m3-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какие данные дать ИИ для расчёта неустойки застройщика?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>В контексте промпта — даты, цена договора и актуальная ставка.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Дату передачи по договору, фактическую дату, цену договора и текущую ключевую ставку ЦБ</text><feedback format="html"><text>Верно: без этих данных расчёт будет гаданием.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только площадь квартиры в квадратных метрах</text><feedback format="html"><text>Площадь сама по себе не определяет неустойку.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Номер подъезда и этаж</text><feedback format="html"><text>Для формулы нужны даты, цена договора и ставка.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Фото фасада дома</text><feedback format="html"><text>Фото фасада не даёт расчётных данных.</text></feedback></answer>
+  </question>
+</quiz>

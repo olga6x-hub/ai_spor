@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 6</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В какой срок госорган обязан ответить на ваше обращение по 59-ФЗ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Срок ответа по 59-ФЗ — 30 дней со дня регистрации.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>30 дней со дня регистрации обращения</text><feedback format="html"><text>Верно: базовый срок — 30 дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>7 рабочих дней всегда</text><feedback format="html"><text>Базовый срок — 30 дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>180 дней без уведомлений</text><feedback format="html"><text>Такой базовый срок не установлен.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Госорган может не отвечать никогда</text><feedback format="html"><text>Ответ обязателен; повторное без изменений допускает правила.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Может ли госорган продлить срок ответа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Продление — максимум ещё 30 дней и обязательно с уведомлением.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Да, не более чем на 30 дней, с уведомлением заявителя</text><feedback format="html"><text>Верно: продление только с уведомлением.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Да, неограниченно без уведомления</text><feedback format="html"><text>Продление ограничено 30 днями.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет, продление запрещено законом</text><feedback format="html"><text>Однократное продление до 30 дней допускается.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только через год после повторного запроса</text><feedback format="html"><text>Продление оформляют заранее с уведомлением.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Госорган бездействует. Как обжаловать это в суд?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>КАС РФ гл. 22, срок — 3 месяца.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>По КАС РФ гл. 22, в срок 3 месяца со дня, когда узнали о нарушении (ст. 219)</text><feedback format="html"><text>Верно: обжалование бездействия/актов госорганов — КАС РФ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>По ТК РФ ст. 392</text><feedback format="html"><text>Трудовой кодекс — про работодателя.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Срока для суда нет никогда</text><feedback format="html"><text>Срок — 3 месяца.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только через письмо президенту</text><feedback format="html"><text>Обжалование бездействия — судебный порядок по КАС РФ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Соседи шумят ночью. Где искать часы «тихого времени»?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Часы тишины — по закону вашего региона.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В региональном законе о тишине: единого федерального времени для всей РФ нет</text><feedback format="html"><text>Верно: например, в Москве ночь 23:00–7:00, в других регионах может быть иначе.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Воздушном кодексе</text><feedback format="html"><text>ВК РФ регулирует авиаперевозки.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В едином федеральном законе, где везде 21:00–8:00</text><feedback format="html"><text>Такого единого времени для всех регионов нет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В трудовом договоре соседа</text><feedback format="html"><text>Тишина регулируется региональными законами.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что помогает при споре с шумными соседями?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Участковый, акт, свидетели и коллективная жалоба.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Вызов участкового, акт соседей/УК, дневник нарушений и коллективная жалоба</text><feedback format="html"><text>Верно: фиксация нарушения усиливает позицию.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ответный шум в три часа ночи</text><feedback format="html"><text>Встречный шум сам делает нарушителем.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Разломать дверь соседа</text><feedback format="html"><text>Самосуд — не способ защиты прав.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только письменная претензия без свидетелей и фиксации</text><feedback format="html"><text>Фиксация и свидетели повышают результат.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В какой срок работодатель обязан выдать полный расчёт при увольнении?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Расчёт — в день увольнения, при споре платят неоспариваемую часть.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В день увольнения; если работника не было — не позднее следующего дня после требования (ст. 140 ТК)</text><feedback format="html"><text>Верно: ст. 140 ТК РФ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Через три месяца после увольнения</text><feedback format="html"><text>Срок — в день увольнения.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Когда бухгалтерия посчитает за квартал</text><feedback format="html"><text>Задержка расчёта нарушает закон.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только после отзыва заявления</text><feedback format="html"><text>Отзыв не отменяет обязанность рассчитаться при увольнении.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Как считается компенсация за задержку зарплаты по ст. 236 ТК РФ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Долг × ключевая ставка ÷ 150 × дни задержки.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Не ниже 1/150 ключевой ставки ЦБ от невыплаченной суммы за каждый день задержки</text><feedback format="html"><text>Верно: действующую ключевую ставку проверяют на дату расчёта.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ровно 1 % от годового оклада в месяц</text><feedback format="html"><text>Ставка привязана к ключевой ставке ЦБ и дням.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Компенсация не положена, если зарплата невысокая</text><feedback format="html"><text>Компенсация положена независимо от размера зарплаты.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Фиксированные 100 ₽ в месяц</text><feedback format="html"><text>Сумма зависит от долга и дней.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Каковы сроки обращения в суд по трудовым спорам (ст. 392 ТК РФ)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>3 месяца общие, 1 месяц увольнение, 1 год зарплата.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>3 месяца общий срок; 1 месяц по увольнению; 1 год по невыплате зарплаты</text><feedback format="html"><text>Верно: три разных срока по ст. 392.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Везде ровно 10 лет</text><feedback format="html"><text>Сроки по трудовым спорам короткие.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1 месяц по любым спорам, включая зарплату</text><feedback format="html"><text>По зарплате — 1 год.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Срока нет, можно подать когда угодно</text><feedback format="html"><text>Пропуск срока — риск отказа в защите.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Кто платит госпошлину работник при трудовом иске и куда жаловаться?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Работник освобождён от пошлины; онлайнинспекция.рф — 30 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Работник освобождён от госпошлины; жалоба — на онлайнинспекция.рф, срок ответа 30 дней</text><feedback format="html"><text>Верно: НК ст. 333.36 и ТК ст. 393.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Работник платит пошлину как за кредит</text><feedback format="html"><text>Работник по трудовым спорам от пошлины освобождён.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Жалуются только в банк</text><feedback format="html"><text>Трудовые споры — к трудинспекции и в суд.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Госпошлину всегда платит нейросеть</text><feedback format="html"><text>Пошлину платит не нейросеть, а льгота освобождает работника.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m6-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Просите ИИ рассчитать компенсацию за задержку зарплаты. Что обязательно сделать с расчётом?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>В расчёте ИИ проверяем ставку ЦБ и арифметику.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Проверить действующую ключевую ставку ЦБ и пересчитать формулу самостоятельно</text><feedback format="html"><text>Верно: ставка меняется, арифметику контролирует человек.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Взять любую ставку из старого примера</text><feedback format="html"><text>Старая ставка исказит расчёт.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Не проверять: ИИ всегда знает текущую ставку на сегодня</text><feedback format="html"><text>У нейросети нет гарантии актуальности данных.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Округлить дни до десяти лет</text><feedback format="html"><text>Дни берутся фактические.</text></feedback></answer>
+  </question>
+</quiz>

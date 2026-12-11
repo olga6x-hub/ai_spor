@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Итоговый тест</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Вы покупаете ноутбук за 80 000 ₽, а через неделю он перестаёт включаться. Что делать в первые 15 дней?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ноутбук входит в перечень ПП № 924: 15 дней на возврат/замену.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Написать претензию по ст. 18 ЗоЗПП: возврат денег или замена в 15-дневный срок</text><feedback format="html"><text>Верно: ноутбук — технически сложный товар, первые 15 дней дают полный выбор.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ждать год, пока кончится гарантия</text><feedback format="html"><text>Ждать не нужно: в 15 дней можно вернуть или заменить.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Продать ноутбук самому, не уведомляя магазин</text><feedback format="html"><text>Это не защищает ваши требования.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Требовать деньги только через три года</text><feedback format="html"><text>Чем раньше обращение, тем проще доказательства.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В том же кейсе магазин тянет время с возвратом денег. В какой срок обязаны вернуть деньги и какая неустойка?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Возврат денег — 10 дней; предел неустойки с 28.12.2025 — сумма покупки.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>10 дней по ст. 22; неустойка 1 % от цены товара в день, но не более уплаченных 80 000 ₽</text><feedback format="html"><text>Верно: предел неустойки — уплаченная за товар сумма.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>30 дней и неустойка без потолка</text><feedback format="html"><text>Срок — 10 дней, потолок — уплаченная сумма.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Деньги возвращать не обязаны, только ремонт</text><feedback format="html"><text>В 15 дней можно требовать возврат денег.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>10 дней и неустойка 100 ₽ в час</text><feedback format="html"><text>100 ₽/час — это ст. 120 ВК РФ про рейсы.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Магазин сомневается в причине поломки ноутбука. Кто организует и оплачивает экспертизу?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Экспертиза при споре — за счёт продавца.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Продавец; если экспертиза покажет отсутствие его вины, покупатель возмещает расходы</text><feedback format="html"><text>Верно: ст. 18 п. 5 ЗоЗПП.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Покупатель обязан оплатить до подачи претензии</text><feedback format="html"><text>Инициатор и плательщик при споре — продавец.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Экспертиза не нужна никогда</text><feedback format="html"><text>При споре о причинах она назначается.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Оплачивает нейросеть</text><feedback format="html"><text>Нейросеть не участвует в расходах.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Пойдёт ли иск по защите прав потребителей на 80 000 ₽ под государственную пошлину?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>До 1 млн ₽ потребительский иск освобождён от госпошлины.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Нет: по искам о защите прав потребителей ценой до 1 млн ₽ госпошлина не взимается</text><feedback format="html"><text>Верно: льгота НК РФ ст. 333.36.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Да, 50 % от суммы иска</text><feedback format="html"><text>Для потребительских исков до 1 млн ₽ льгота.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Да, только если ответчик крупная сеть</text><feedback format="html"><text>Размер ответчика не отменяет льготу.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет, только если нейросеть подписала иск</text><feedback format="html"><text>Льгота от подписанта не зависит.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Товар на маркетплейсе надлежащего качества не подошёл. Какой срок на отказ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 26.1: до передачи без ограничений, после — 7 дней или 3 месяца.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>До передачи — в любое время, после передачи — 7 дней; без письменной памятки — 3 месяца</text><feedback format="html"><text>Верно: ст. 26.1 ЗоЗПП.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Всегда 30 дней</text><feedback format="html"><text>Базовый срок — 7 дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отказ невозможен после оплаты</text><feedback format="html"><text>Оплата не отменяет право отказа.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только 24 часа с момента заказа</text><feedback format="html"><text>Такого срока в законе нет.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Банк навязал страховку при кредите. Ваш первый шаг для возврата?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>30 календарных дней по ст. 7 353-ФЗ (с 21.01.2024).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Подать отказ в 30-дневный период охлаждения по ст. 7 закона о потребительском кредите</text><feedback format="html"><text>Верно: 30 календарных дней для страховки при кредите.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Подать отказ в 14-дневный период охлаждения по Указанию ЦБ № 3854-У</text><feedback format="html"><text>14 дней — для остальных добровольных страховок; при кредите — 30.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Написать в Росздравнадзор</text><feedback format="html"><text>Банк контролирует ЦБ РФ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отказаться от страховки невозможно</text><feedback format="html"><text>Период охлаждения именно для отказа.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Страховая по ОСАГО не платила 10 дней сверх срока. Что вы вправе требовать?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>ОСАГО: 1 %/день + обязательный финуполномоченный.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Неустойку 1 % в день от размера возмещения (до страховой суммы); перед судом — финуполномоченный</text><feedback format="html"><text>Верно: ст. 12 40-ФЗ и 123-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только извинения по телефону</text><feedback format="html"><text>Есть денежная неустойка.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>100 ₽ в час до половины билета</text><feedback format="html"><text>Это норма о рейсах, не ОСАГО.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу суд без финуполномоченного</text><feedback format="html"><text>Досудебный порядок обязателен.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Оператор повысил тариф без согласования. Что вы можете сделать?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Отказ от одностороннего изменения без неустойки.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Расторгнуть договор без неустойки и требовать перерасчёт неоказанных услуг</text><feedback format="html"><text>Верно: ст. 44–45 126-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Платить вечно на новых условиях</text><feedback format="html"><text>Одностороннее изменение даёт право отказа.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Жаловаться только в трудовую инспекцию</text><feedback format="html"><text>Качество связи — Роскомнадзор.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: тариф меняется только оператором</text><feedback format="html"><text>Абонент защищён законом.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Горячая вода не соответствует норме. Первый шаг для перерасчёта?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Заявка → акт → перерасчёт (0,1 % за час за каждые 3 °C сверх допуска).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Заявка в диспетчерскую и акт замера по ПП № 354</text><feedback format="html"><text>Верно: без акта период нарушения не подтверждён.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Полный отказ платить за квартиру</text><feedback format="html"><text>Это ведёт к задолженности.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Жалоба в Росавиацию</text><feedback format="html"><text>ЖКХ контролирует ГЖИ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Смена водоснабжения через суд за один день</text><feedback format="html"><text>Сначала фиксация нарушения.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Как рассчитывается неустойка за просрочку передачи квартиры гражданином?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Для граждан — 1/150 ключевой ставки от цены договора.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Цена договора × ключевая ставка ЦБ ÷ 150 × дни просрочки</text><feedback format="html"><text>Верно: ст. 6 214-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>100 ₽ за час задержки</text><feedback format="html"><text>Это формула авиаперевозки.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1 % в день от цены договора без потолка</text><feedback format="html"><text>Для застройщика ставка 1/150.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Фиксированные 10 000 ₽ за месяц</text><feedback format="html"><text>Сумма считается от цены договора.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q11</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Рейс задержан на 7 часов днём. Что положено по ФАП-82?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>ФАП-82: 2 ч напитки, 4 ч еда, 8/6 ч гостиница.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Напитки (2 ч), горячее питание (4 ч); гостиница — при дневной задержке более 8 часов</text><feedback format="html"><text>Верно: на 7 часах положены напитки и питание.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только гостиница уже на втором часе</text><feedback format="html"><text>Гостиница — днём после 8 часов.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: питание только при полной отмене</text><feedback format="html"><text>Питание положено при задержке от 4 часов.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>100 ₽ в час плюс бесплатная пересадка без права отказа</text><feedback format="html"><text>Права включают напитки/питание, а не только штраф.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q12</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В поликлинике отказали в выборе врача. На что опираться?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Выбор врача и организации — ст. 21 323-ФЗ.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>323-ФЗ ст. 19 и 21 (право на медпомощь и выбор врача), жалоба в СМО и Росздравнадзор</text><feedback format="html"><text>Верно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только на устные правила регистратуры</text><feedback format="html"><text>Регистратура не отменяет закон.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>На ст. 120 ВК РФ</text><feedback format="html"><text>Это авиационная статья.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>На правила розничной продажи</text><feedback format="html"><text>Медицина регулируется 323-ФЗ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q13</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Госорган не отвечает на жалобу 40 дней. Что делать?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Продление до 30 дней с уведомлением; обжалование бездействия — КАС РФ.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Проверить продление с уведомлением; бездействие обжаловать по КАС РФ гл. 22 в 3 месяца</text><feedback format="html"><text>Верно: без уведомления срок не продлён; эскалация — суд по КАС.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Смириться: 40 дней — стандартный срок без продления</text><feedback format="html"><text>Без продления срок — 30 дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Написать только в банк</text><feedback format="html"><text>К банку ситуация не относится.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Подать в суд за один день без жалоб</text><feedback format="html"><text>Порядок включает фиксацию нарушения срока.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q14</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Соседи сверлят в воскресенье днём. Правильная позиция?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Тишина и ремонт — по региональному закону.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Проверить закон своего региона о тишине и ремонтных работах; фиксировать через участкового</text><feedback format="html"><text>Верно: нормы региональные, Москва 23:00–7:00 — лишь пример.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ссылаться на единый федеральный запрет ремонта в выходные</text><feedback format="html"><text>Такого единого запрета для всей РФ нет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ответить шумом ночью</text><feedback format="html"><text>Так нарушите и вы.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу требовать выселения по трудовому кодексу</text><feedback format="html"><text>ТК РФ не про соседей.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q15</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Работодатель задержал расчёт при увольнении. Ваши требования?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 140 + ст. 236 ТК РФ; трудинспекция и суд без пошлины.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Выплату в день увольнения (ст. 140) + компенсацию 1/150 ключевой ставки за день (ст. 236)</text><feedback format="html"><text>Верно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только выходное пособие в размере годового оклада</text><feedback format="html"><text>Компенсация считается по ст. 236.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Жалобу в Роспотребнадзор как единственный путь</text><feedback format="html"><text>Трудовая инспекция и суд — основные пути.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Госпошлину за работника в любом случае</text><feedback format="html"><text>Работник освобождён от пошлины.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q16</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Срок обращения в суд по спору об увольнении?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>По увольнению — 1 месяц; по зарплате — 1 год; общий — 3 месяца.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>1 месяц со дня, когда узнали о нарушении (ст. 392 ТК РФ)</text><feedback format="html"><text>Верно: по увольнению — 1 месяц.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>3 года на любой трудовой спор</text><feedback format="html"><text>По увольнению срок короткий — 1 месяц.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>10 дней</text><feedback format="html"><text>Срок — 1 месяц.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Срока нет</text><feedback format="html"><text>Сроки установлены ст. 392.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q17</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Нейросеть дала ссылку на несуществующую статью в претензии. Что делать?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Первая проверка — статьи закона.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Проверить норму по актуальному закону и исправить ссылку до отправки документа</text><feedback format="html"><text>Верно: ИИ-черновик проверяют.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отправить как есть: звучит убедительно</text><feedback format="html"><text>Выдуманная статья подорвёт доверие к претензии.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Попросить нейросеть придумать другое название закона</text><feedback format="html"><text>Источник не выдумывают.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Убрать вообще все ссылки, даже верные</text><feedback format="html"><text>Верные ссылки полезны.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q18</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какой запрос даст лучший результат для спора с магазином?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Формула из пяти блоков.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Роль + факты с датами/суммой + задача (претензия) + структура + тон</text><feedback format="html"><text>Верно: полная формула.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Одно слово «жалоба»</text><feedback format="html"><text>Мало контекста для точного документа.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Персональные данные всех соседей</text><feedback format="html"><text>Лишние данные не нужны.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Просьба написать текст с угрозами и оскорблениями</text><feedback format="html"><text>Тон должен быть официальным и уверенным.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q19</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какой шаг курса следует после получения документа от ИИ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Статьи → сроки и суммы → реквизиты.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Сверить статьи, пересчитать сроки/суммы, вписать реквизиты и проверить их</text><feedback format="html"><text>Верно: правило трёх проверок.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу отправить документ без чтения</text><feedback format="html"><text>Ответственность за документ на вас.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сохранить как обещанный выигрыш дела</text><feedback format="html"><text>Исход дела никто не обещает.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Удалить подпись и даты</text><feedback format="html"><text>Без подписи и дат документ неполноценен.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>final-q20</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Дело крупное и пойдёт в суд. Как правильно использовать материалы курса?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Материалы — не юридическая консультация; сложные споры — с живым юристом.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Подготовить документы с ИИ и показать их живому юристу перед подачей</text><feedback format="html"><text>Верно: курс даёт инструменты, но не юридическую консультацию по вашему делу.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Рассчитывать, что ИИ заменит юриста в суде</text><feedback format="html"><text>Нейросеть не представляет интересы в суде.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Не проверять законы, потому что курс недавно вышел</text><feedback format="html"><text>Нормы всё равно проверяют на дату использования.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отправить документы ведомствам без вашего участия</text><feedback format="html"><text>Подписываете и подаёте вы.</text></feedback></answer>
+  </question>
+</quiz>

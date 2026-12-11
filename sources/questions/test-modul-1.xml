@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 1</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Смартфон сломался на третий день после покупки. Как поставить задачу нейросети, чтобы получить полезный черновик?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Формула промпта: роль, контекст, задача, формат, тон.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Дать роль юриста, контекст с датами и суммой, задачу, структуру документа и тон</text><feedback format="html"><text>Верно: все пять блоков формулы на месте.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Написать «составь претензию по закону», без деталей покупки</text><feedback format="html"><text>Без контекста нейросеть выдаст общий шаблон.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Загрузить фото паспорта и попросить разобраться</text><feedback format="html"><text>Персональные данные нейросети не нужны.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отправить в суд ответ нейросети сразу, как есть</text><feedback format="html"><text>Черновик сначала проверяют статьи, сроки и реквизиты.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Из каких пяти блоков состоит формула промпта в курсе?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Роль → контекст → задача → формат → тон.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Роль, контекст, задача, формат, тон</text><feedback format="html"><text>Верно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Приветствие, жалоба, угроза, подпись, печать</text><feedback format="html"><text>Это не формула запроса, а элементы самого документа.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Тема, адресат, срок, сумма, штамп</text><feedback format="html"><text>Здесь нет роли и формата, а штамп — часть оформления.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Вопрос, ответ, уточнение, проверка, отправка</text><feedback format="html"><text>Это этапы диалога с нейросетью, а не блоки промпта.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Нейросеть уверенно сослалась на «статью 999 ЗоЗПП». Ваши действия?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Первая проверка ответа ИИ — статьи закона.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Открыть актуальный текст закона и сверить номер и содержание статьи</text><feedback format="html"><text>Верно: нейросеть иногда выдумывает номера или берёт старую редакцию.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Оставить как есть: раз звучит уверенно, значит верно</text><feedback format="html"><text>Уверенный тон не означает точность.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу написать нейросети, что она права, и попросить усилить</text><feedback format="html"><text>Нужно проверить источник, а не усиливать ошибку.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Заменить на первую попавшуюся статью из поиска</text><feedback format="html"><text>Закон открывают на официальном портале или в справочной системе.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Нейросеть дала общий ответ без нужных пунктов претензии. Что сделать?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Первый ответ нейросети дорабатывают уточняющими запросами.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Уточнить запрос: попросить добавить правовое обоснование и структуру по пунктам</text><feedback format="html"><text>Верно: первый ответ — заготовка, диалог доводит её до ума.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу отказаться от ИИ — он не умеет юридические тексты</text><feedback format="html"><text>Часто достаточно одного уточняющего запроса.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отправить документ без правовых оснований</text><feedback format="html"><text>Без оснований претензия теряет вес.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Поменять только шрифт и подпись</text><feedback format="html"><text>Проблема в содержании, а не в оформлении.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Откуда брать актуальный текст закона для проверки ответа ИИ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Сверяйте нормы с актуальной редакцией закона.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Официальный портал правовой информации, КонсультантПлюс или Гарант</text><feedback format="html"><text>Верно: это проверяемые источники норм.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Первый блог из поисковика</text><feedback format="html"><text>В блоге может быть старая редакция.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Комментарии в соцсетях</text><feedback format="html"><text>Комментарии — не источник нормы.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Случайная статья без даты редакции</text><feedback format="html"><text>Без даты редакции нельзя доверять цифрам.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что обязательно пересчитать самому в расчёте неустойки от нейросети?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Вторая проверка — сроки и суммы.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Сроки просрочки и итоговую сумму</text><feedback format="html"><text>Верно: арифметику проверяет человек.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: нейросеть считает всегда без ошибок</text><feedback format="html"><text>Нейросеть может ошибиться в датах и арифметике.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только количество страниц документа</text><feedback format="html"><text>Объём документа не влияет на сумму.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только название магазина</text><feedback format="html"><text>Название тоже проверяют, но сроки и суммы — в первую очередь.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что вы проверяете в шапке готового документа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Третья проверка — реквизиты.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Кто, кому и от кого: свои данные и точные реквизиты адресата</text><feedback format="html"><text>Верно: нейросеть не знает адресов магазина и ваших данных.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только красивый шрифт</text><feedback format="html"><text>Реквизиты важнее шрифта.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего, нейросеть сама знает адрес магазина</text><feedback format="html"><text>У неё нет этих данных.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Удаляете адресата, чтобы документ был универсальным</text><feedback format="html"><text>Без адресата документ не подать.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Как выстроить рабочее место для практики курса?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Урок и ИИ-чат работают в двух окнах рядом.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Одно окно с уроком, второе с ИИ-чатом: копируете промпт, вписываете свои данные</text><feedback format="html"><text>Верно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Запомнить весь урок наизусть и ничего не записывать</text><feedback format="html"><text>Готовые промпты лежат в карточке урока.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сначала оплатить подписку на самый дорогой сервис</text><feedback format="html"><text>Подойдёт любой доступный вам ИИ-чат.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Печатать всё в один текстовый файл без структуры</text><feedback format="html"><text>Удобнее два окна рядом.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ситуация сложная, сумма крупная, дело пойдёт в суд. Как используете ИИ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Крупная сумма и суд — повод показать черновики живому юристу.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Получить черновик документов и структуру аргументов, а перед судом показать материалы живому юристу</text><feedback format="html"><text>Верно: ИИ ускоряет черновик, но не заменяет юриста в сложном деле.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Полностью положиться на ИИ и в суд тоже отправить его</text><feedback format="html"><text>В суд ходит человек, а не нейросеть.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Не использовать ИИ вовсе, даже для черновика</text><feedback format="html"><text>Черновик ИИ экономит время даже для юриста.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Попросить нейросеть обещать стопроцентный выигрыш</text><feedback format="html"><text>Никто не может обещать исход суда.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m1-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что указать в тестовом запросе к нейросети вместо реальных данных?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>В промптах используем плейсхолдеры вместо реальных персональных данных.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Вымышленные или обезличенные данные: +7 000 000-00-00, без паспортных номеров</text><feedback format="html"><text>Верно: для учебных и черновых запросов хватает плейсхолдеров.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Полные паспортные данные соседа</text><feedback format="html"><text>Чужие персональные данные нельзя передавать.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Номер своей банковской карты</text><feedback format="html"><text>Данные карты нейросети не нужны.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: пусть нейросеть сама найдёт ваш адрес</text><feedback format="html"><text>Плейсхолдеры вписывают вместо пустых мест.</text></feedback></answer>
+  </question>
+</quiz>

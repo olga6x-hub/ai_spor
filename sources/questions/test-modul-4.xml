@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 4</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>При оформлении кредита банк добавил добровольную страховку. Сколько дней на отказ в период охлаждения?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>30 календарных дней; ст. 7 ФЗ № 353-ФЗ «О потребительском кредите (займе)» (с 21.01.2024).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>30 календарных дней со дня заключения договора страхования</text><feedback format="html"><text>Верно: страховка оформлена при кредите — ст. 7 353-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>3 дня с момента первого платежа</text><feedback format="html"><text>Срок — 30 календарных дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>14 календарных дней</text><feedback format="html"><text>14 дней — для остальных добровольных страховок (Указание 3854-У), а при кредите — 30.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нельзя отказаться, раз договор подписан</text><feedback format="html"><text>Период охлаждения позволяет отказаться без причины.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какой документ устанавливает 30-дневный период охлаждения для страховки при кредите?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Правильный акт — ст. 7 ФЗ № 353-ФЗ «О потребительском кредите (займе)».</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>ФЗ № 353-ФЗ «О потребительском кредите (займе)»</text><feedback format="html"><text>Верно: 30 дней для страховки при кредите.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Указание Банка России № 3854-У от 20.11.2015</text><feedback format="html"><text>3854-У даёт 14 дней для остальных добровольных страховок.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>ПП РФ № 2463</text><feedback format="html"><text>ПП № 2463 — правила розничной продажи, не страхование.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Приказ Минздрава № 922н</text><feedback format="html"><text>Это медицинский документ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Банк отказал в возврате навязанной страховки. Куда жаловаться и какой срок ответа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Жалоба на банк — через интернет-приёмную cbr.ru, 30 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В интернет-приёмную Банка России, срок рассмотрения — 30 дней</text><feedback format="html"><text>Верно: ЦБ рассматривает нарушения прав потребителей финансовых услуг.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Росздравнадзор</text><feedback format="html"><text>Росздравнадзор курирует медицину, не банки.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Ространснадзор</text><feedback format="html"><text>Ространснадзор — транспорт.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никуда, решение банка окончательно</text><feedback format="html"><text>Есть жалоба в ЦБ и судебный порядок.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>КАСКО: страховая не платит в срок. Применяется ли ЗоЗПП?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>К КАСКО применяется ЗоЗПП: неустойка, моральный вред, штраф 50 %.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Да: можно требовать неустойку, моральный вред и штраф 50 % (Пленум ВС № 20)</text><feedback format="html"><text>Верно: добровольное страхование подпадает под ЗоЗПП.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет: ЗоЗПП действует только на бытовые товары</text><feedback format="html"><text>Пленум ВС подтверждает применение ЗоЗПП к КАСКО.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только если полис бумажный</text><feedback format="html"><text>Формат полиса не отменяет ЗоЗПП.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только при споре с соседями</text><feedback format="html"><text>ЗоЗПП защищает потребителя в отношениях со страховщиком.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Сколько дней у страховщика на выплату по ОСАГО после принятия заявления?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>ОСАГО: 20 календарных дней (без нерабочих праздничных), ст. 12 40-ФЗ.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>20 календарных дней, за исключением нерабочих праздничных</text><feedback format="html"><text>Верно: ст. 12 40-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>10 рабочих дней без исключений</text><feedback format="html"><text>Срок — 20 календарных дней без праздников.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>90 дней всегда</text><feedback format="html"><text>Стандартный срок — 20 календарных дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>30 дней, как на ответ ведомства</text><feedback format="html"><text>30 дней — срок 59-ФЗ для обращений в госорганы, не для ОСАГО.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Как рассчитывается неустойка за просрочку выплаты по ОСАГО?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Неустойка ОСАГО: 1 %/день от возмещения, не выше страховой суммы.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>1 % в день от размера страхового возмещения, но не более страховой суммы</text><feedback format="html"><text>Верно: база — размер возмещения, потолок — страховая сумма.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>3 % от стоимости автомобиля</text><feedback format="html"><text>Для ОСАГО ставка 1 % от размера возмещения.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1 % от стоимости полиса без ограничений</text><feedback format="html"><text>База — размер возмещения, а не цена полиса.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Неустойка по ОСАГО не предусмотрена</text><feedback format="html"><text>Она предусмотрена ст. 12 40-ФЗ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что обязательно сделать по спору ОСАГО до суда?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Порядок: претензия страховщику → финуполномоченный → суд.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Пройти досудебный порядок через финансового уполномоченного (123-ФЗ)</text><feedback format="html"><text>Верно: с 01.06.2019 обращение к финуполномоченному обязательно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сразу писать в Конституционный Суд</text><feedback format="html"><text>КС РФ не рассматривает такие споры.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Сначала сменить номер автомобиля</text><feedback format="html"><text>Это не имеет отношения к процедуре.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: финуполномоченный отменён</text><feedback format="html"><text>Обязательный порядок действует.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Оператор связи в одностороннем порядке повысил тариф. Ваши права по 126-ФЗ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Расторжение без неустойки и перерасчёт неоказанных услуг.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Отказаться от договора без неустойки и расторгнуть его в любое время с оплатой фактических услуг</text><feedback format="html"><text>Верно: ст. 44–45 126-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Оплачивать повышенный тариф до конца года без альтернатив</text><feedback format="html"><text>Одностороннее изменение не связывает вас.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Требовать бесплатную связь без ограничения срока</text><feedback format="html"><text>Оплачиваются фактически оказанные услуги.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Платить штраф оператору за разрыв договора</text><feedback format="html"><text>При расторжении по 126-ФЗ неустойка с абонента не взимается.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Куда жаловаться на качество связи и какой срок ответа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Жалобы на связь — Роскомнадзор, 30 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В Роскомнадзор, срок рассмотрения — 30 дней</text><feedback format="html"><text>Верно: Роскомнадзор + 59-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Росавиацию</text><feedback format="html"><text>Росавиация — авиаперевозки.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В жилинспекцию</text><feedback format="html"><text>Жилинспекция — ЖКХ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В трудовую инспекцию</text><feedback format="html"><text>Трудовая инспекция — работодатели.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m4-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В договоре скорость интернета указана как «до 100 Мбит/с». Что это значит для спора?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>«До … Мбит/с» — верхний ориентир, а не гарантия каждой минуты.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Жёсткой фиксированной скорости нет, но качество и перерасчёт при непредоставлении услуг можно оспорить</text><feedback format="html"><text>Верно: формулировка «до» отражает максимальную скорость; перерасчёт за неоказанные услуги сохраняется.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Оператор обязан давать ровно 100 Мбит/с каждую секунду</text><feedback format="html"><text>«До» — не фиксированное значение.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Можно не платить никогда и без последствий</text><feedback format="html"><text>Отказ от оплаты не заменяет претензию и перерасчёт.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Скорость вообще никак не регулируется</text><feedback format="html"><text>Качество связи контролирует Роскомнадзор.</text></feedback></answer>
+  </question>
+</quiz>

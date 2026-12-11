@@ -1,0 +1,414 @@
+{
+  "schema_version": "0.5",
+  "slug": "ai-spor",
+  "title": "ИИ в бытовых спорах: как защитить свои права с помощью искусственного интеллекта",
+  "short_title": "ИИ в спорах",
+  "kind": "paid",
+  "format": "scorm",
+  "category": "Искусственный Интеллект",
+  "language": "ru",
+  "audience": "Взрослые без юридической подготовки, которые хотят решать бытовые споры (покупки, ЖКХ, финансы, транспорт) с помощью ИИ-помощника",
+  "touches_children": false,
+  "tests_policy": {
+    "video_minutes_per_test": 30
+  },
+  "duration_text": "вместе с практикой около 8 часов",
+  "partner": null,
+  "price": {
+    "amount": 990,
+    "currency": "RUB",
+    "enrolperiod_days": 365
+  },
+  "voice": {
+    "engine": "speechkit-livetts",
+    "voices": [
+      {
+        "role": "hero:Вера",
+        "name": "vera",
+        "emotion": "casual",
+        "speed": 1.0
+      },
+      {
+        "role": "hero:Максим",
+        "name": "denis",
+        "emotion": "casual",
+        "speed": 1.0
+      }
+    ]
+  },
+  "heroes": {
+    "fictional": true,
+    "disclaimer": "Все герои историй вымышленные, совпадения случайны. Ведущие — Вера и Максим, тоже вымышленные."
+  },
+  "ai_media": {
+    "voice": true,
+    "images": true,
+    "video": false
+  },
+  "texts": {
+    "podrobnee_full": "texts/podrobnee-full.html",
+    "podrobnee_clone": "texts/podrobnee-clone.html",
+    "soderzhanie": "texts/soderzhanie.html",
+    "soderzhanie_free_block": "texts/soderzhanie-free-block.html",
+    "chto_dalshe": "texts/chto-dalshe.html"
+  },
+  "free_clone": {
+    "scope": "lesson1",
+    "include_tests": true
+  },
+  "sections": [
+    {
+      "id": "m1",
+      "title": "Модуль 1. С чего начать",
+      "items": [
+        {
+          "id": "l01",
+          "type": "scorm",
+          "number": 1,
+          "title": "Урок 1. Как работать с курсом и ИИ-помощником",
+          "after": [],
+          "package": "scorm/01-kak-rabotat-s-kursom.zip",
+          "duration_text": "около 20 минут"
+        },
+        {
+          "id": "t1",
+          "type": "quiz",
+          "title": "Тест модуля 1",
+          "questions": "questions/test-modul-1.xml",
+          "kind": "module",
+          "after": [
+            "l01"
+          ]
+        },
+        {
+          "id": "f-materialy",
+          "type": "file",
+          "title": "Учебные шаблоны и чек-лист (архив)",
+          "path": "files/materialy-kursa.zip",
+          "completion": "none",
+          "after": []
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Модуль 2. Покупки и маркетплейсы",
+      "items": [
+        {
+          "id": "l02",
+          "type": "scorm",
+          "number": 2,
+          "title": "Урок 2. Возврат бракованного товара",
+          "after": [],
+          "package": "scorm/02-vozvrat-brakovanogo-tovara.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l03",
+          "type": "scorm",
+          "number": 3,
+          "title": "Урок 3. Спор с маркетплейсом",
+          "after": [],
+          "package": "scorm/03-spor-s-marketplejsom.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l04",
+          "type": "scorm",
+          "number": 4,
+          "title": "Урок 4. Навязанная гарантия и ремонт в автосервисе",
+          "after": [],
+          "package": "scorm/04-navyazannaya-garantiya-avtoservis.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "t2",
+          "type": "quiz",
+          "title": "Тест модуля 2",
+          "questions": "questions/test-modul-2.xml",
+          "kind": "module",
+          "after": [
+            "l02",
+            "l03",
+            "l04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Модуль 3. ЖКХ и жильё",
+      "items": [
+        {
+          "id": "l05",
+          "type": "scorm",
+          "number": 5,
+          "title": "Урок 5. Перерасчёт за некачественные услуги ЖКХ",
+          "after": [],
+          "package": "scorm/05-pereraschyot-uslug-zhkh.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l06",
+          "type": "scorm",
+          "number": 6,
+          "title": "Урок 6. Спор с управляющей компанией",
+          "after": [],
+          "package": "scorm/06-spor-s-upravlyayushchey-kompaniey.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l07",
+          "type": "scorm",
+          "number": 7,
+          "title": "Урок 7. Спор с застройщиком",
+          "after": [],
+          "package": "scorm/07-spor-s-zastroyshchikom.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "t3",
+          "type": "quiz",
+          "title": "Тест модуля 3",
+          "questions": "questions/test-modul-3.xml",
+          "kind": "module",
+          "after": [
+            "l05",
+            "l06",
+            "l07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Модуль 4. Финансы и связь",
+      "items": [
+        {
+          "id": "l08",
+          "type": "scorm",
+          "number": 8,
+          "title": "Урок 8. Спор с банком — навязанная страховка и комиссии",
+          "after": [],
+          "package": "scorm/08-spor-s-bankom.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l09",
+          "type": "scorm",
+          "number": 9,
+          "title": "Урок 9. Отказ в страховой выплате",
+          "after": [],
+          "package": "scorm/09-otkaz-v-strakhovoy-vyplate.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l10",
+          "type": "scorm",
+          "number": 10,
+          "title": "Урок 10. Спор с оператором связи",
+          "after": [],
+          "package": "scorm/10-spor-s-operatorom-svyazi.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "t4",
+          "type": "quiz",
+          "title": "Тест модуля 4",
+          "questions": "questions/test-modul-4.xml",
+          "kind": "module",
+          "after": [
+            "l08",
+            "l09",
+            "l10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Модуль 5. Здоровье и транспорт",
+      "items": [
+        {
+          "id": "l11",
+          "type": "scorm",
+          "number": 11,
+          "title": "Урок 11. Жалоба на поликлинику",
+          "after": [],
+          "package": "scorm/11-zhaloba-na-polikliniku.zip",
+          "duration_text": "около 22 минут"
+        },
+        {
+          "id": "l12",
+          "type": "scorm",
+          "number": 12,
+          "title": "Урок 12. Спор с частной клиникой",
+          "after": [],
+          "package": "scorm/12-spor-s-chastnoy-klinikoy.zip",
+          "duration_text": "около 22 минут"
+        },
+        {
+          "id": "l13",
+          "type": "scorm",
+          "number": 13,
+          "title": "Урок 13. Задержка или отмена рейса",
+          "after": [],
+          "package": "scorm/13-zaderzhka-ili-otmena-reysa.zip",
+          "duration_text": "около 23 минут"
+        },
+        {
+          "id": "l14",
+          "type": "scorm",
+          "number": 14,
+          "title": "Урок 14. Спор с железнодорожным перевозчиком",
+          "after": [],
+          "package": "scorm/14-spor-s-zheleznodorozhnym-perevozchikom.zip",
+          "duration_text": "около 23 минут"
+        },
+        {
+          "id": "t5",
+          "type": "quiz",
+          "title": "Тест модуля 5",
+          "questions": "questions/test-modul-5.xml",
+          "kind": "module",
+          "after": [
+            "l11",
+            "l12",
+            "l13",
+            "l14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Модуль 6. Универсальные инструменты",
+      "items": [
+        {
+          "id": "l15",
+          "type": "scorm",
+          "number": 15,
+          "title": "Урок 15. Жалобы в государственные органы",
+          "after": [],
+          "package": "scorm/15-zhaloby-v-gosudarstvennye-organy.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l16",
+          "type": "scorm",
+          "number": 16,
+          "title": "Урок 16. Спор с шумными соседями",
+          "after": [],
+          "package": "scorm/16-spor-s-shumymi-sosedyami.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "l17",
+          "type": "scorm",
+          "number": 17,
+          "title": "Урок 17. Спор с работодателем",
+          "after": [],
+          "package": "scorm/17-spor-s-rabotodatelem.zip",
+          "duration_text": "около 30 минут"
+        },
+        {
+          "id": "t6",
+          "type": "quiz",
+          "title": "Тест модуля 6",
+          "questions": "questions/test-modul-6.xml",
+          "kind": "module",
+          "after": [
+            "l15",
+            "l16",
+            "l17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonus",
+      "title": "Бонус: библиотеки",
+      "items": [
+        {
+          "id": "b1",
+          "type": "scorm",
+          "title": "Библиотека промптов",
+          "after": [],
+          "package": "scorm/18-biblioteka-promptov.zip",
+          "number": 18,
+          "duration_text": "справочный модуль"
+        },
+        {
+          "id": "b2",
+          "type": "scorm",
+          "title": "Библиотека кейсов",
+          "after": [],
+          "package": "scorm/19-biblioteka-keysov.zip",
+          "number": 19,
+          "duration_text": "справочный модуль"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "title": "Модуль 7. Итоговый тест и финальный кейс",
+      "items": [
+        {
+          "id": "t-final",
+          "type": "quiz",
+          "title": "Итоговый тест",
+          "questions": "questions/test-itogovyj.xml",
+          "kind": "final",
+          "after": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ]
+        },
+        {
+          "id": "p-final",
+          "type": "page",
+          "title": "Финальный практический кейс",
+          "html": "pages/finalnyj-keys.html",
+          "after": []
+        }
+      ]
+    }
+  ],
+  "certificate": {
+    "after": [
+      "l02",
+      "l03",
+      "l04",
+      "l05",
+      "l06",
+      "l07",
+      "l08",
+      "l09",
+      "l10",
+      "l11",
+      "l12",
+      "l13",
+      "l14",
+      "l15",
+      "l16",
+      "l17",
+      "t2",
+      "t3",
+      "t4",
+      "t5",
+      "t6",
+      "t-final"
+    ],
+    "lessons_text": "уроки 2–17, тесты модулей 2–6 и итоговый тест"
+  },
+  "images": {
+    "course": "images/course.jpg",
+    "welcome": "images/welcome.jpg",
+    "tile": "images/tile.jpg",
+    "source": "images/course-source.png"
+  }
+}

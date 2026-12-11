@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 5</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Поликлиника отказывается направить к специалисту. Кто выдаёт направление и какие права у вас есть?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Направление — через лечащего врача; право выбора — ст. 21 323-ФЗ.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Направление выдаёт лечащий врач; у вас есть право на выбор врача и медорганизации (ст. 19, 21 323-ФЗ)</text><feedback format="html"><text>Верно: направление идёт через лечащего врача по порядку Минздрава.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Направление выдаёт только кассир поликлиники</text><feedback format="html"><text>Направление выдаёт врач.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отказать в медпомощи поликлиника вправе всегда</text><feedback format="html"><text>Отказ в медпомощи недопустим.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Выбрать врача можно только за плату</text><feedback format="html"><text>Право выбора врача и организации закреплено ст. 21 323-ФЗ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какой бесплатный канал защиты прав по ОМС можно использовать параллельно с жалобой?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Страховая медицинская организация помогает застрахованному бесплатно.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Обратиться в свою страховую медицинскую организацию (СМО по ОМС)</text><feedback format="html"><text>Верно: СМО защищает права застрахованных и проводит экспертизу качества.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В страховую ОСАГО</text><feedback format="html"><text>ОСАГО к полису ОМС отношения не имеет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только к коммерческому юристу, бесплатных каналов нет</text><feedback format="html"><text>Обращение в СМО бесплатно.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никто не разбирает жалобы по ОМС</text><feedback format="html"><text>Есть СМО, фонд ОМС и Росздравнадзор.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Куда эскалировать жалобу на качество медицинской помощи и какой срок ответа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Росздравнадзор рассматривает жалобы на качество медпомощи за 30 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В территориальный орган Росздравнадзора, срок рассмотрения — 30 дней</text><feedback format="html"><text>Верно: Росздравнадзор + 59-ФЗ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Роспотребнадзор по любым медспорам</text><feedback format="html"><text>Качество медпомощи контролирует Росздравнадзор.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Росавиацию</text><feedback format="html"><text>Это не авиаперевозка.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Срок ответа не ограничен</text><feedback format="html"><text>По 59-ФЗ ответ дают до 30 дней.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Платная клиника оказала услугу некачественно. Какие требования доступны по ст. 29 ЗоЗПП?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 29 ЗоЗПП + ПП РФ № 1006 от 04.10.2012.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Устранить недостаток, снизить цену, возместить расходы на исправление или вернуть деньги</text><feedback format="html"><text>Верно: платные медуслуги регулируются ЗоЗПП и ПП № 1006.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только извинения в устной форме</text><feedback format="html"><text>Есть имущественные требования.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Требовать компенсацию в размере зарплаты за год автоматически</text><feedback format="html"><text>Размер определяется убытками и законом.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Платные услуги ЗоЗПП не регулирует</text><feedback format="html"><text>ЗоЗПП распространяется на платные медуслуги.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Задержан рейс на 5 часов. Что должна предоставить авиакомпания по ФАП-82?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>ФАП-82: 2 ч напитки, 4 ч питание, гостиница днём &gt;8 ч / ночью &gt;6 ч.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Напитки (после 2 часов) и горячее питание (после 4 часов)</text><feedback format="html"><text>Верно: 2 ч — напитки, 4 ч — питание; гостиница при задержке днём &gt;8 ч, ночью &gt;6 ч.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только извинения: питание положено после суток</text><feedback format="html"><text>Напитки — с 2 часов, питание — с 4 часов.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Гостиницу уже через час ожидания</text><feedback format="html"><text>Гостиница — днём более 8 часов, ночью более 6.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего, если билет куплен со скидкой</text><feedback format="html"><text>Права зависят от задержки, а не от скидки.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какой штраф перевозчик платит за просрочку доставки пассажира по ст. 120 ВК РФ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 120 ВК РФ: 100 ₽/час, не более 50 % провозной платы.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>100 ₽ за каждый час просрочки, но не более 50 % провозной платы</text><feedback format="html"><text>Верно: ст. 120 ВК РФ.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>25 % МРОТ за весь рейс</text><feedback format="html"><text>Такой нормы больше нет; правильно 100 ₽/час до 50 % платы.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>500 ₽ в день без ограничений</text><feedback format="html"><text>Ставка почасовая, с потолком 50 %.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Штрафа нет, только возврат налогов</text><feedback format="html"><text>Штраф прямо предусмотрен ст. 120.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Рейс отменили. Как вернуть деньги за билет?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Отмена рейса — полный возврат стоимости билета.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Требовать возврата полной стоимости билета; жалобы — в Росавиацию или Роспотребнадзор (30 дней)</text><feedback format="html"><text>Верно: при отмене/задержке возвращается полная стоимость.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Вернуть можно только половину стоимости</text><feedback format="html"><text>При отмене возврат полной стоимости.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Деньги сгорают, если не пришли на стойку</text><feedback format="html"><text>Отмена рейса — основание для возврата.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Жаловаться только в жилинспекцию</text><feedback format="html"><text>По авиаперевозкам жалуются в Росавиацию/Роспотребнадзор.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>В поезде не работает кондиционер в жару. Как обосновать требование?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>За качество ж/д услуги отвечает перевозчик по ЗоЗПП.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Через ЗоЗПП ст. 29 как услугу ненадлежащего качества: прямой нормы про кондиционер в 18-ФЗ нет</text><feedback format="html"><text>Верно: опираемся на общие правила о качестве услуги.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>По ст. 28 ВК РФ</text><feedback format="html"><text>ВК РФ — воздушный транспорт, и ст. 28 там не про это.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никак: пассажир поезда прав не имеет</text><feedback format="html"><text>Права есть по ЗоЗПП.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Требовать увольнения машиниста по закону о тишине</text><feedback format="html"><text>Это не связано с качеством услуги.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Куда жаловаться на железнодорожного перевозчика?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Жалобы на ж/д перевозчика — Роспотребнадзор и Ространснадзор.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В Роспотребнадзор и Ространснадзор</text><feedback format="html"><text>Верно: защита прав потребителей + транспортный надзор.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В Росавиацию</text><feedback format="html"><text>Росавиация курирует авиацию.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>В трудовую инспекцию</text><feedback format="html"><text>Трудовая инспекция — не про перевозки.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никуда: перевозчик вне контроля</text><feedback format="html"><text>Есть оба надзорных канала и суд.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m5-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Что важно проверить перед подачей иска по медицинскому спору, если дело сложное?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Сложные медицинские споры требуют экспертизы и проверки живым юристом.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Правовые ссылки, расчёт убытков и заключения экспертизы; показать материалы юристу</text><feedback format="html"><text>Верно: черновик ИИ проверяют, а медицинские нюансы лучше с юристом.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только длину заголовка иска</text><feedback format="html"><text>Содержание важнее заголовка.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: ИИ сам сдаст документы в суд</text><feedback format="html"><text>Подача и подпись — за человеком.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Удалить все приложения</text><feedback format="html"><text>Приложения подтверждают расходы и нарушения.</text></feedback></answer>
+  </question>
+</quiz>

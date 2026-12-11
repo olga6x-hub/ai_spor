@@ -1,0 +1,7 @@
+*.mp3
+_tts_parts/
+preview.html
+__pycache__/
+*.pyc
+dist/
+releases/*.zip

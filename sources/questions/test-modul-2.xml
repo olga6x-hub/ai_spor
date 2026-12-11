@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/top/ИИ в спорах/Тест модуля 2</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q01</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Смартфон (технически сложный товар) сломался на десятый день после покупки, без существенного недостатка. Можно ли вернуть деньги?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Первые 15 дней для техсложного товара — возврат или замена без дополнительных условий.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Да: в первые 15 дней с передачи товара действуют права по ст. 18 ЗоЗПП</text><feedback format="html"><text>Верно: 15 дней — окно для замены или возврата техсложного товара.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет: техсложный товар возвращают только через год</text><feedback format="html"><text>Напротив, первые 15 дней дают больше возможностей.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только если товар числится в перечне ПП № 2463</text><feedback format="html"><text>Перечень техсложных товаров утверждён ПП № 924 от 10.11.2011.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нет, покупатель обязан всегда мириться с ремонтом</text><feedback format="html"><text>В 15 дней можно выбрать замену или возврат.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q02</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Через два месяца после покупки ноутбука обнаружился обычный недостаток. В каком случае можно требовать возврат денег?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>После 15 дней возврат за техсложный товар возможен только в трёх случаях по п. 1 ст. 18.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Если обнаружен существенный недостаток или нарушены сроки устранения недостатков</text><feedback format="html"><text>Верно: после 15 дней это два из трёх законных оснований (третье — более 30 дней простоя за год гарантии).</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Всегда, достаточно просто потребовать деньги</text><feedback format="html"><text>После 15 дней для техсложного товара нужны специальные основания.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никогда: после 15 дней нет никаких прав</text><feedback format="html"><text>Права сохраняются по гарантии и в перечисленных случаях.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только с согласия продавца</text><feedback format="html"><text>Основания для возврата установлены законом, а не волей продавца.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q03</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Продавец спорит, что трещина возникла по вашей вине, и назначает экспертизу. Кто её оплачивает?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>По ст. 18 п. 5 экспертизу оплачивает продавец; при отсутствии его вины расходы возмещает потребитель.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Продавец; если экспертиза подтвердит отсутствие его вины, расходы возмещает покупатель</text><feedback format="html"><text>Верно: проверку качества и экспертизу при споре проводит продавец за свой счёт.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Покупатель в любом случае до подачи претензии</text><feedback format="html"><text>Предоплата экспертизы покупателем не требуется.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Нейросеть оплачивает через свой счёт</text><feedback format="html"><text>Нейросеть не сторона спора.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Экспертиза запрещена, если продавец не признаёт вину</text><feedback format="html"><text>Как раз при споре о причинах экспертиза назначается.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q04</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Магазин просрочил возврат денег. Как считается неустойка по ст. 23 ЗоЗПП?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>База — цена товара, ставка 1 % в день, с 01.02.2026 потолок — уплаченная за товар сумма.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>1 % от цены товара за день просрочки, но не больше суммы, уплаченной за товар</text><feedback format="html"><text>Верно: с 01.02.2026 (500-ФЗ) действует предел в уплаченную сумму.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>1 % от любой требуемой суммы, без верхнего предела</text><feedback format="html"><text>База — цена товара, а с 01.02.2026 есть предел.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>0,1 % от стоимости доставки</text><feedback format="html"><text>Такой ставки для ст. 23 нет.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Неустойка за товар не положена</text><feedback format="html"><text>За нарушение сроков ст. 20–22 она положена.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q05</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Купили через маркетплейс качественный товар, но он не подошёл. До какого срока можно отказаться?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>До передачи — отказ в любое время; после передачи — 7 дней; деньги — не позднее 10 дней.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>В любое время до передачи товара, а после передачи — 7 дней</text><feedback format="html"><text>Верно: ст. 26.1 ЗоЗПП; деньги возвращают до 10 дней за вычетом доставки возврата.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только в день заказа до оплаты</text><feedback format="html"><text>Отказ возможен и после оплаты, в том числе 7 дней после передачи.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ровно 3 дня после получения</text><feedback format="html"><text>По ст. 26.1 — 7 дней.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Никогда: купленное на маркетплейсе не возвращается</text><feedback format="html"><text>Дистанционная продажа специально допускает отказ.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q06</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Продавец на маркетплейсе не дал письменную информацию о порядке возврата при доставке. Какой срок отказа?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Нет письменной информации о возврате в момент доставки — 3 месяца.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Три месяца со дня передачи товара</text><feedback format="html"><text>Верно: без письменной памятки срок вырастает с 7 дней до 3 месяцев.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Один год на любой товар</text><feedback format="html"><text>Срок — 3 месяца, не год.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Десять дней на обработку возврата площадкой</text><feedback format="html"><text>Отдельной нормы «10 дней маркетплейсу на обработку» не существует.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Срок не изменится</text><feedback format="html"><text>Отсутствие письменной информации продлевает срок до 3 месяцев.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q07</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Магазин продал ноутбук только вместе с платной «дополнительной гарантией». Как оценивает это закон?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Обусловливание покупки товара другими услугами ничтожно (п. 1 и пп. 5 п. 2 ст. 16).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Условие ничтожно по ст. 16 ЗоЗПП: можно требовать возврата уплаченного</text><feedback format="html"><text>Верно: нельзя обусловливать продажу товара покупкой других товаров или услуг.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Допустимо, если гарантия оформлена отдельным чеком</text><feedback format="html"><text>Оформление не делает навязанное условие законным.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Допустимо, если продавец сказал, что гарантия полезная</text><feedback format="html"><text>Польза по мнению продавца не отменяет ничтожность.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Запрещено только в интернет-магазинах</text><feedback format="html"><text>Ст. 16 действует и для офлайн-продаж.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q08</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Автосервис сорвал срок ремонта. Что НЕ входит в ваши права по ст. 28 ЗоЗПП?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ст. 28 даёт выбор способов реагирования на просрочку; «бесплатный ремонт без срока» — не право.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Требовать бесплатный ремонт без ограничения по времени</text><feedback format="html"><text>Верно: такого права нет. Можно назначить новый срок, передать третьим лицам за разумную цену, уменьшить цену или отказаться.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Назначить новый срок исполнения</text><feedback format="html"><text>Это прямо предусмотрено ст. 28.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Поручить ремонт третьим лицам за разумную цену с возмещением расходов</text><feedback format="html"><text>Это тоже право по ст. 28.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Отказаться от договора и требовать неустойку за просрочку</text><feedback format="html"><text>И это входит в права потребителя.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q09</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Какие документы важнее всего собрать до спора с автосервисом?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>В промпте и претензии опираемся на заказ-наряд, акты, чеки и переписку.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Заказ-наряд, акт приёма-передачи, чек и переписку</text><feedback format="html"><text>Верно: они фиксируют работы, сроки, оплату и условия.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только фото номера автомобиля</text><feedback format="html"><text>Одного номера недостаточно для доказательства условий.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Ничего: нейросеть вспомнит ваш визит сама</text><feedback format="html"><text>У нейросети нет доступа к вашим документам.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Только рекламный буклет автосервиса</text><feedback format="html"><text>Буклет не подтверждает фактические договорённости.</text></feedback></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>m2-q10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Нейросеть в претензии сослалась на «перечень технически сложных товаров по ПП РФ № 2463». Ваша реакция?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Перечень технически сложных товаров — ПП РФ № 924 от 10.11.2011.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <answer fraction="100" format="html"><text>Сверить документ: перечень утверждён ПП РФ № 924 от 10.11.2011</text><feedback format="html"><text>Верно: ПП № 2463 — про правила розничной продажи, а не перечень техсложных товаров.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Оставить ссылку: номер похож на правильный</text><feedback format="html"><text>Похожий номер не заменяет проверку.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Удалить любые ссылки на постановления</text><feedback format="html"><text>Правильную ссылку нужно исправить, а не удалять все.</text></feedback></answer>
+    <answer fraction="0" format="html"><text>Попросить нейросеть придумать более звучный номер</text><feedback format="html"><text>Номера не выдумывают.</text></feedback></answer>
+  </question>
+</quiz>
