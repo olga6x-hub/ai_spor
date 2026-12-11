@@ -6,6 +6,8 @@
 
 **Озвучка:** `harness/tools/gen_sp_livetts.py` (Python 3.10 + aiohttp, Realtime WebSocket `speech-realtime-max-tts-live`, `vera`/`denis`, `role=casual`, скорость 1.0; паузы 0,18/0,35/1,00 с). ВАЖНО: диалоговая модель иногда импровизирует на вопросах Максима — в скрипт встроена проверка длительности (`>0,55 с/слово` → пересинтез в новой сессии); 98 подозрительных реплик переозвучены. B3a пройден фактически: М2–М6 = 46–50 мин чистого звука. SCORM G3 проверен в Playwright с моком LMS (`passed` на 60 % + resume).
 
+**GitHub:** https://github.com/olga6x-hub/ai_spor (private); релиз v1.0 — https://github.com/olga6x-hub/ai_spor/releases/tag/v1.0; ассет `ai-spor-v1.0-moodle-delivery.zip` (111 114 375 Б, sha256 `e05636f0…df286a5`).
+
 **Передача:** мастер — `HANDOVER_MOODLE.md`; релиз v1.0 — `releases/ai-spor-v1.0-moodle-delivery.zip` (111,11 МБ, sha256 `e05636f0…df286a5`); отдельный репозиторий передачи — `C:/Users/Olga/ai-spor-delivery` (harness целиком не публикуется: в истории чужой Chromium-профиль с токенами).
 
 **Осталось:** загрузить SCORM в реальный Moodle и проверить плеер; ударения вне урока 11 (realtime-голоса не поддерживают разметку) — решение владельца; ПП 354 — после 31.12.2027.
